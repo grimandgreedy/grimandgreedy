@@ -26,6 +26,10 @@
 
 
 ## viewport-lib
+> **[viewport-lib-hub](https://github.com/grimandgreedy/viewport-lib-hub)**
+> Plugins, extensions, companions for viewport-lib
+> ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
 > **[viewport-lib-io](https://github.com/grimandgreedy/viewport-lib-io)**
 > File format loaders and exporters for viewport-lib
 > ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
