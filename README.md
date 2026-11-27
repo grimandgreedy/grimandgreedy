@@ -8,7 +8,7 @@
 ## Public Projects
 
 > **[viewport-lib](https://github.com/grimandgreedy/viewport-lib)**
-> GPU-accelerated 3D viewport rendering library
+> 3D and 2D renderer for Rust
 > ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 > **[Poincaré](https://github.com/grimandgreedy/poincare)**
