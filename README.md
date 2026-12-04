@@ -38,6 +38,10 @@
 > Terrain scene item plugin for viewport-lib; stitched mesh patches with dynamic culling
 > ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
+> **[viewport-lib-liquid](https://github.com/grimandgreedy/viewport-lib-liquid)**
+> Water and liquid rendering for viewport-lib
+> ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
 ## Other
 > **[spatial-query](https://github.com/grimandgreedy/spatial-query)**
 > N-dimensional spatial query engine
